@@ -125,7 +125,7 @@ export class JBTooltipWebComponent extends JBBaseComponent {
       return;
     }
     this.#clearHideTimeout();
-    this.elements.tooltip.showPopover({ source: this.#trigger });
+    this.elements.tooltip.showPopover({ source: this.#trigger instanceof HTMLElement ? this.#trigger : undefined });
   }
 
   /** Closes the tooltip. */

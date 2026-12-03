@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.5.1]
+
+- fix trigger on non HTML element like svg
+
 ## [0.5.0] - 2026-10-08
 
 ### Added
